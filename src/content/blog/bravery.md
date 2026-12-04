@@ -16,7 +16,7 @@ Andy put it in one sentence: **you cannot be [courageous](/courage) while commit
 
 Boldness — **intrepidness** — is the power to push past the fear of being seen, judged, or stopped. Firefighters need it. So does the man who [speaks an unwelcome truth](/seven-taboos) in a hostile room. So does the shooter.
 
-Think of **activation energy** in chemistry: a reaction will not start until something pushes it over the hump. We have a hump of our own — **the fear of embarrassment** — the hardwiring that keeps us in line with the group. My son is entering his teens, and boys that age would rather die than be embarrassed in front of their friends. **Boldness is the push over the hump.** It says nothing about where the person lands: the same push carries a rescue or a massacre.
+Think of **activation energy** in chemistry: a reaction will not start until something pushes it over the hump. We have a hump of our own — **the fear of embarrassment** — the hardwiring that keeps us in line with the group. My son is entering his teens, and boys that age would rather die than be embarrassed in front of their friends. The internet has a crude name for men who decide to push anyway: [retardmaxxing](/retardmaxx). **Boldness is the push over the hump.** It says nothing about where the person lands: the same push carries a rescue or a massacre.
 
 Courage is **boldness with a verdict attached**: this act, here, now, is good. **Remove the verdict and you have nerve left over. Nerve is not a virtue.**
 
