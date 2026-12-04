@@ -76,6 +76,8 @@ Look at men in 2026. Anxious. Medicated. Scrolling. Talked out of their own [str
 
 Into that walks a man with a cigar who tells them to stop, breathe, act, and rest in what they already are. Retardmaxx. Be a retard. Crude name. Right medicine. A Christian brother pointing a whole generation of lost men back toward the oldest news there is: you don’t have to earn your way into being a man. In Christ, you already are one. Now go stand in the world and let it see.
 
+One thing to keep straight, though: the push is not the virtue. Fearless men have gone over that hump straight into wreckage. I laid out the difference in [boldness is not courage](/bravery) — boldness only becomes good when it lands on something good, and here the landing place is Christ.
+
 Retardmaxx, brothers. But the greatest mog in history came from a cross. Go and [be like Him](/jesus-academia).
 
 > “I came to cast fire on the earth, and would that it were already kindled!”
