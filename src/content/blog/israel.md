@@ -7,6 +7,8 @@ tags: ["israel", "eschatology", "theology", "faith"]
 pairedSlug: "이스라엘"
 ---
 
+*“A guest post from Jason, my brother in Christ: after a year of prayer and long conversations, I have learned more from him than he knows.”*
+
 *Reflections on Israel, Bible Prophecy, and God’s Unfolding Plan*
 
 I am fortunate to regard ‘Joseph’ as a close friend and brother in Christ. We have spent many precious hours together praying, enjoying fellowship, and discussing various biblical topics. Recently, he invited me to write for his blog to share my perspective on my journey as a believer. Naturally, this led to a subject that has long drawn me in and keeps our conversations lively: **Bible prophecy**, specifically regarding the Jewish people, the nation of Israel, and their role in God’s unfolding plan for the world.
