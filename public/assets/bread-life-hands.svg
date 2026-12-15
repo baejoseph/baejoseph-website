@@ -1,39 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="1000" height="660" rx="14" fill="#fbf8f1" stroke="#e3d7c2" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+  <radialGradient id="bg0" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#c98a3a"/>
+      <stop offset="100%" stop-color="#c98a3a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="bg1" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#3d5f76"/>
+      <stop offset="100%" stop-color="#3d5f76" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="bg2" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#6b7f4a"/>
+      <stop offset="100%" stop-color="#6b7f4a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="bg3" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#7b8794"/>
+      <stop offset="100%" stop-color="#7b8794" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="bgc" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#7a6a58"/><stop offset="45%" stop-color="#3b3026"/><stop offset="100%" stop-color="#261f17"/></radialGradient>
+  <radialGradient id="cg0" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#c98a3a"/>
+      <stop offset="100%" stop-color="#c98a3a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="cg1" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#b5452f"/>
+      <stop offset="100%" stop-color="#b5452f" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="cg2" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#6b7f4a"/>
+      <stop offset="100%" stop-color="#6b7f4a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="cg3" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#7b8794"/>
+      <stop offset="100%" stop-color="#7b8794" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="cgc" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#7a6a58"/><stop offset="45%" stop-color="#3b3026"/><stop offset="100%" stop-color="#261f17"/></radialGradient>
+  </defs>
+  <rect width="1000" height="680" rx="14" fill="#fbf8f1" stroke="#e3d7c2" stroke-width="2"/>
   <text x="56" y="62" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9b8767">THE SET OF HANDS LIFE USES</text>
   <text x="56" y="96" font-size="30" font-weight="600" fill="#2a2118">One hand each, without exception</text>
-  <line x1="500" y1="122" x2="500" y2="602" stroke="#d6c8ae" stroke-width="1.5"/>
-
-  <!-- left: L-alanine -->
-  <text x="250" y="152" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#b0762c">PROTEINS</text>
-  <g fill="#2a2118" font-size="23">
-    <text x="250" y="212" text-anchor="middle">COOH</text>
-    <line x1="250" y1="224" x2="250" y2="412" stroke="#2a2118" stroke-width="2.5"/>
-    <line x1="172" y1="310" x2="328" y2="310" stroke="#2a2118" stroke-width="2.5"/>
-    <circle cx="250" cy="310" r="3" fill="#2a2118"/>
-    <text x="156" y="319" text-anchor="end">H2N</text>
-    <text x="344" y="319" text-anchor="start">H</text>
-    <text x="250" y="444" text-anchor="middle">CH3</text>
-  </g>
-  <text x="250" y="500" text-anchor="middle" font-size="25" font-weight="600" fill="#b0762c">L</text>
-  <text x="250" y="534" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every amino acid your body builds</text>
-  <text x="250" y="556" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">L-alanine</text>
-
-  <!-- right: D-glucose -->
-  <text x="750" y="152" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#3d5f76">SUGARS</text>
-  <g fill="#2a2118" font-size="21">
-    <text x="750" y="196" text-anchor="middle">CHO</text>
-    <line x1="750" y1="206" x2="750" y2="506" stroke="#2a2118" stroke-width="2.5"/>
-    <line x1="680" y1="246" x2="820" y2="246" stroke="#2a2118" stroke-width="2.5"/>
-    <text x="664" y="254" text-anchor="end">H</text><text x="836" y="254" text-anchor="start">OH</text>
-    <line x1="680" y1="311" x2="820" y2="311" stroke="#2a2118" stroke-width="2.5"/>
-    <text x="664" y="319" text-anchor="end">HO</text><text x="836" y="319" text-anchor="start">H</text>
-    <line x1="680" y1="376" x2="820" y2="376" stroke="#2a2118" stroke-width="2.5"/>
-    <text x="664" y="384" text-anchor="end">H</text><text x="836" y="384" text-anchor="start">OH</text>
-    <line x1="680" y1="441" x2="820" y2="441" stroke="#2a2118" stroke-width="2.5"/>
-    <text x="664" y="449" text-anchor="end">H</text><text x="836" y="449" text-anchor="start">OH</text>
-    <text x="750" y="540" text-anchor="middle">CH2OH</text>
-  </g>
-  <text x="750" y="586" text-anchor="middle" font-size="25" font-weight="600" fill="#3d5f76">D</text>
-  <text x="750" y="620" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every sugar you eat — D-glucose</text>
+  <line x1="500" y1="130" x2="500" y2="620" stroke="#d6c8ae" stroke-width="1.5"/>
+  <text x="250" y="148" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#b0762c">PROTEINS</text>
+  <line x1="250" y1="350" x2="245.5" y2="220.1" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="245.5" cy="220.1" r="27" fill="url(#bg0)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="243.7" y="176.1" text-anchor="middle" font-size="20" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">COOH</text>
+  <line x1="250" y1="350" x2="364.8" y2="411.0" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="364.8" cy="411.0" r="27" fill="url(#bg1)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="409.8" y="442.0" text-anchor="start" font-size="20" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">NH2</text>
+  <polygon points="247.9,346.6 131.8,406.2 147.7,431.6 252.1,353.4" fill="#4a3f33"/>
+  <circle cx="139.8" cy="418.9" r="27" fill="url(#bg2)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="139.8" y="477.9" text-anchor="middle" font-size="20" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CH3</text>
+  <line x1="235.7" y1="337.2" x2="231.5" y2="345.3" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="220.1" y1="327.1" x2="214.3" y2="338.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="204.4" y1="317.0" x2="197.2" y2="330.7" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="188.8" y1="306.9" x2="180.1" y2="323.3" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="173.1" y1="296.8" x2="162.9" y2="316.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="157.4" y1="286.7" x2="145.8" y2="308.7" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="141.8" y1="276.6" x2="128.6" y2="301.3" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="135.2" cy="289.0" r="27" fill="url(#bg3)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="90.2" y="272.0" text-anchor="end" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <circle cx="250" cy="350" r="23" fill="url(#bgc)" stroke="#1d1711" stroke-width="1.5"/>
+  <text x="250" y="357" text-anchor="middle" font-size="19" fill="#f7f1e4" font-family="Inter, Arial, sans-serif">C</text>
+  <text x="250" y="580" text-anchor="middle" font-size="25" font-weight="600" fill="#b0762c">L</text>
+  <text x="250" y="616" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every amino acid your body builds</text>
+  <text x="250" y="640" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">L-alanine</text>
+  <text x="750" y="148" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#3d5f76">SUGARS</text>
+  <line x1="750" y1="350" x2="754.5" y2="220.1" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="754.5" cy="220.1" r="27" fill="url(#cg0)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="756.3" y="176.1" text-anchor="middle" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CHO</text>
+  <line x1="750" y1="350" x2="635.2" y2="411.0" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="635.2" cy="411.0" r="27" fill="url(#cg1)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="590.2" y="442.0" text-anchor="end" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <polygon points="747.9,353.4 852.3,431.6 868.2,406.2 752.1,346.6" fill="#4a3f33"/>
+  <circle cx="860.2" cy="418.9" r="27" fill="url(#cg2)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="860.2" y="477.9" text-anchor="middle" font-size="18" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CH2OH</text>
+  <line x1="768.5" y1="345.3" x2="764.3" y2="337.2" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="785.7" y1="338.0" x2="779.9" y2="327.1" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="802.8" y1="330.7" x2="795.6" y2="317.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="819.9" y1="323.3" x2="811.2" y2="306.9" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="837.1" y1="316.0" x2="826.9" y2="296.8" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="854.2" y1="308.7" x2="842.6" y2="286.7" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="871.4" y1="301.3" x2="858.2" y2="276.6" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="864.8" cy="289.0" r="27" fill="url(#cg3)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="909.8" y="272.0" text-anchor="start" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <circle cx="750" cy="350" r="23" fill="url(#cgc)" stroke="#1d1711" stroke-width="1.5"/>
+  <text x="750" y="357" text-anchor="middle" font-size="19" fill="#f7f1e4" font-family="Inter, Arial, sans-serif">C</text>
+  <text x="750" y="580" text-anchor="middle" font-size="25" font-weight="600" fill="#3d5f76">D</text>
+  <text x="750" y="616" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every sugar you eat — D-glyceraldehyde</text>
+  <text x="750" y="640" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">the reference D-sugar</text>
 </svg>

@@ -1,34 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="1000" height="560" rx="14" fill="#fbf8f1" stroke="#e3d7c2" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+  <radialGradient id="ag0" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#c98a3a"/>
+      <stop offset="100%" stop-color="#c98a3a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="ag1" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#b5452f"/>
+      <stop offset="100%" stop-color="#b5452f" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="ag2" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#6b7f4a"/>
+      <stop offset="100%" stop-color="#6b7f4a" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="ag3" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.75"/>
+      <stop offset="30%" stop-color="#7b8794"/>
+      <stop offset="100%" stop-color="#7b8794" stop-opacity="0.82"/></radialGradient>
+<radialGradient id="agc" cx="35%" cy="28%" r="75%">
+      <stop offset="0%" stop-color="#7a6a58"/><stop offset="45%" stop-color="#3b3026"/><stop offset="100%" stop-color="#261f17"/></radialGradient>
+  </defs>
+  <rect width="1000" height="620" rx="14" fill="#fbf8f1" stroke="#e3d7c2" stroke-width="2"/>
   <text x="56" y="62" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9b8767">CHIRALITY</text>
   <text x="56" y="96" font-size="30" font-weight="600" fill="#2a2118">One carbon, two hands</text>
-  <line x1="500" y1="146" x2="500" y2="496" stroke="#c9b795" stroke-width="2" stroke-dasharray="7 9"/>
-  <text x="500" y="126" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#a1906f" text-anchor="middle">MIRROR PLANE</text>
-
-  <!-- L-glyceraldehyde (left) -->
-  <g fill="#2a2118" font-size="24">
-    <text x="300" y="182" text-anchor="middle">CHO</text>
-    <line x1="300" y1="194" x2="300" y2="430" stroke="#2a2118" stroke-width="2.5"/>
-    <line x1="212" y1="300" x2="388" y2="300" stroke="#2a2118" stroke-width="2.5"/>
-    <circle cx="300" cy="300" r="3" fill="#2a2118"/>
-    <text x="196" y="309" text-anchor="end">HO</text>
-    <text x="404" y="309" text-anchor="start">H</text>
-    <text x="300" y="462" text-anchor="middle">CH2OH</text>
-  </g>
-  <text x="300" y="518" text-anchor="middle" font-size="22" font-weight="600" fill="#b0762c">L</text>
-
-  <!-- D-glyceraldehyde (right) -->
-  <g fill="#2a2118" font-size="24">
-    <text x="700" y="182" text-anchor="middle">CHO</text>
-    <line x1="700" y1="194" x2="700" y2="430" stroke="#2a2118" stroke-width="2.5"/>
-    <line x1="612" y1="300" x2="788" y2="300" stroke="#2a2118" stroke-width="2.5"/>
-    <circle cx="700" cy="300" r="3" fill="#2a2118"/>
-    <text x="596" y="309" text-anchor="end">H</text>
-    <text x="804" y="309" text-anchor="start">OH</text>
-    <text x="700" y="462" text-anchor="middle">CH2OH</text>
-  </g>
-  <text x="700" y="518" text-anchor="middle" font-size="22" font-weight="600" fill="#3d5f76">D</text>
-
-  <text x="300" y="544" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8a7a62">levo — the left hand</text>
-  <text x="700" y="544" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8a7a62">dextro — the right hand</text>
+  <line x1="500" y1="196" x2="500" y2="500" stroke="#c9b795" stroke-width="2" stroke-dasharray="7 9"/>
+  <text x="500" y="530" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#a1906f">MIRROR PLANE</text>
+  <line x1="285" y1="335" x2="279.8" y2="185.1" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="279.8" cy="185.1" r="27" fill="url(#ag0)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="278.0" y="141.1" text-anchor="middle" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CHO</text>
+  <line x1="285" y1="335" x2="417.4" y2="405.4" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="417.4" cy="405.4" r="27" fill="url(#ag1)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="462.5" y="436.4" text-anchor="start" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <polygon points="282.9,331.6 149.8,401.8 165.7,427.2 287.1,338.4" fill="#4a3f33"/>
+  <circle cx="157.8" cy="414.5" r="27" fill="url(#ag2)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="157.8" y="473.5" text-anchor="middle" font-size="20" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CH2OH</text>
+  <line x1="268.2" y1="320.9" x2="263.9" y2="329.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="250.0" y1="309.5" x2="244.3" y2="320.3" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="231.9" y1="298.0" x2="224.6" y2="311.6" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="213.7" y1="286.6" x2="205.0" y2="303.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="195.5" y1="275.1" x2="185.3" y2="294.3" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="177.3" y1="263.7" x2="165.6" y2="285.6" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="159.1" y1="252.2" x2="146.0" y2="276.9" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="152.6" cy="264.6" r="27" fill="url(#ag3)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="107.5" y="247.6" text-anchor="end" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <circle cx="285" cy="335" r="23" fill="url(#agc)" stroke="#1d1711" stroke-width="1.5"/>
+  <text x="285" y="342" text-anchor="middle" font-size="19" fill="#f7f1e4" font-family="Inter, Arial, sans-serif">C</text>
+  <line x1="715" y1="335" x2="720.2" y2="185.1" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="720.2" cy="185.1" r="27" fill="url(#ag0)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="722.0" y="141.1" text-anchor="middle" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CHO</text>
+  <line x1="715" y1="335" x2="582.6" y2="405.4" stroke="#4a3f33" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="582.6" cy="405.4" r="27" fill="url(#ag1)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="537.5" y="436.4" text-anchor="end" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">OH</text>
+  <polygon points="712.9,338.4 834.3,427.2 850.2,401.8 717.1,331.6" fill="#4a3f33"/>
+  <circle cx="842.2" cy="414.5" r="27" fill="url(#ag2)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="842.2" y="473.5" text-anchor="middle" font-size="20" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">CH2OH</text>
+  <line x1="736.1" y1="329.0" x2="731.8" y2="320.9" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="755.7" y1="320.3" x2="750.0" y2="309.5" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="775.4" y1="311.6" x2="768.1" y2="298.0" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="795.0" y1="303.0" x2="786.3" y2="286.6" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="814.7" y1="294.3" x2="804.5" y2="275.1" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="834.4" y1="285.6" x2="822.7" y2="263.7" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="854.0" y1="276.9" x2="840.9" y2="252.2" stroke="#4a3f33" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="847.4" cy="264.6" r="27" fill="url(#ag3)" stroke="#2a2118" stroke-opacity="0.22" stroke-width="1.5"/>
+  <text x="892.5" y="247.6" text-anchor="start" font-size="22" fill="#2a2118" font-family="Georgia, 'Times New Roman', serif">H</text>
+  <circle cx="715" cy="335" r="23" fill="url(#agc)" stroke="#1d1711" stroke-width="1.5"/>
+  <text x="715" y="342" text-anchor="middle" font-size="19" fill="#f7f1e4" font-family="Inter, Arial, sans-serif">C</text>
+  <text x="285" y="582" text-anchor="middle" font-size="22" font-weight="600" fill="#b0762c">L</text>
+  <text x="715" y="582" text-anchor="middle" font-size="22" font-weight="600" fill="#3d5f76">D</text>
+  <text x="285" y="608" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8a7a62">levo — the left hand</text>
+  <text x="715" y="608" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" letter-spacing="1.5" fill="#8a7a62">dextro — the right hand</text>
 </svg>

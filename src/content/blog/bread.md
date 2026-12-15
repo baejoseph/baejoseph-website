@@ -18,11 +18,13 @@ That shape in space is called **chirality**, from the Greek word for hand. Pictu
 
 **Life runs on one set of hands only.** Every sugar you eat is the D form. Every amino acid in every protein your body builds is the L form. **Not ninety-nine per cent.** **The mirror forms are absent entirely.** **A sugar that is half left-handed is not half food; it is not food.** **Your enzymes are shaped for one hand and treat the other as a stranger.**
 
-![L-alanine, the left-handed amino acid of proteins, beside D-glucose, the right-handed sugar of food](/assets/bread-life-hands.svg)
+![L-alanine, the left-handed amino acid of proteins, beside D-glyceraldehyde, the reference D-sugar](/assets/bread-life-hands.svg)
 
-*The hands life uses: every protein from L-amino acids, every sugar D.*
+*The hands life uses: L-alanine for proteins; D-glyceraldehyde, the reference sugar.*
 
 **And no machine that is not itself alive can make that purity.** Spark carbon dioxide with this catalyst or that, drive it with sunlight, and you get a fifty-fifty mixture, a molecular stalemate useless for building a working body. The only path to pure D-sugar or pure L-amino acids is to borrow the machinery of something already living. Which means **every meal is inherited from a death**. The wheat gave its seed. The yeast spent itself. **Something broke so that you could stand.**
+
+This is not an accident of biology. **God wove death and resurrection into the very fabric of life.** Every food we need requires another living thing to lay down its life so that it becomes food for us: the seed must fall into the ground and die before there is a harvest, the grape must be crushed before there is wine, the lamb must give its life before its blood can save. Creation has been preaching this from the first morning: **life comes out of death, and resurrection comes through crucifixion.** The death and resurrection of Jesus — our redemption — was not a plan bolted on afterwards. It was the pattern woven into creation from the beginning.
 
 ## “I am the bread of life”
 
