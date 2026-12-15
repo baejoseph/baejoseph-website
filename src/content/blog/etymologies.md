@@ -7,6 +7,17 @@ tags: ["family", "theology"]
 pairedSlug: "어원"
 ---
 
+<div class="card tldr">
+<strong>TL;DR — three new books are out.</strong> The characters of the Chinese carry Genesis, and all four languages of Scripture now sit in one volume.<br /><br />
+<strong>📕 Etymologies — Hebrew, Greek, Latin, and Chinese</strong><br />
+412 pages · five courses of thirty-one days · paperback $20.99 / £14.99 / €19.99<br />
+<a href="https://amzn.eu/d/030dyf8r">🇬🇧 Amazon UK</a> · <a href="https://a.co/d/0aZ28cBs">🇺🇸 Amazon US</a> · 💻 Kindle $5.99 / £3.99 / €4.49<br /><br />
+<strong>📘📗 Also out: the Chinese edition, in two volumes</strong><br />
+Volume 1 — Genesis in easy characters · <code>979-8-14357-278-2</code><br />
+Volume 2 — Genesis 1–11, one character a day · <code>979-8-14358-190-6</code><br />
+Both sit under the collection on Amazon, in the same Word Roots series.
+</div>
+
 I published three books in quick succession.
 
 My first three commercial books ever, with my name on the cover. (Not counting my [doctorate dissertation](https://www.mathgenealogy.org/id.php?id=203936).)
