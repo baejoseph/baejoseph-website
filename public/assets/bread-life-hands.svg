@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660" font-family="Georgia, 'Times New Roman', serif">
+  <rect width="1000" height="660" rx="14" fill="#fbf8f1" stroke="#e3d7c2" stroke-width="2"/>
+  <text x="56" y="62" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="3" fill="#9b8767">THE SET OF HANDS LIFE USES</text>
+  <text x="56" y="96" font-size="30" font-weight="600" fill="#2a2118">One hand each, without exception</text>
+  <line x1="500" y1="122" x2="500" y2="602" stroke="#d6c8ae" stroke-width="1.5"/>
+
+  <!-- left: L-alanine -->
+  <text x="250" y="152" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#b0762c">PROTEINS</text>
+  <g fill="#2a2118" font-size="23">
+    <text x="250" y="212" text-anchor="middle">COOH</text>
+    <line x1="250" y1="224" x2="250" y2="412" stroke="#2a2118" stroke-width="2.5"/>
+    <line x1="172" y1="310" x2="328" y2="310" stroke="#2a2118" stroke-width="2.5"/>
+    <circle cx="250" cy="310" r="3" fill="#2a2118"/>
+    <text x="156" y="319" text-anchor="end">H2N</text>
+    <text x="344" y="319" text-anchor="start">H</text>
+    <text x="250" y="444" text-anchor="middle">CH3</text>
+  </g>
+  <text x="250" y="500" text-anchor="middle" font-size="25" font-weight="600" fill="#b0762c">L</text>
+  <text x="250" y="534" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every amino acid your body builds</text>
+  <text x="250" y="556" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">L-alanine</text>
+
+  <!-- right: D-glucose -->
+  <text x="750" y="152" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" letter-spacing="2.5" fill="#3d5f76">SUGARS</text>
+  <g fill="#2a2118" font-size="21">
+    <text x="750" y="196" text-anchor="middle">CHO</text>
+    <line x1="750" y1="206" x2="750" y2="506" stroke="#2a2118" stroke-width="2.5"/>
+    <line x1="680" y1="246" x2="820" y2="246" stroke="#2a2118" stroke-width="2.5"/>
+    <text x="664" y="254" text-anchor="end">H</text><text x="836" y="254" text-anchor="start">OH</text>
+    <line x1="680" y1="311" x2="820" y2="311" stroke="#2a2118" stroke-width="2.5"/>
+    <text x="664" y="319" text-anchor="end">HO</text><text x="836" y="319" text-anchor="start">H</text>
+    <line x1="680" y1="376" x2="820" y2="376" stroke="#2a2118" stroke-width="2.5"/>
+    <text x="664" y="384" text-anchor="end">H</text><text x="836" y="384" text-anchor="start">OH</text>
+    <line x1="680" y1="441" x2="820" y2="441" stroke="#2a2118" stroke-width="2.5"/>
+    <text x="664" y="449" text-anchor="end">H</text><text x="836" y="449" text-anchor="start">OH</text>
+    <text x="750" y="540" text-anchor="middle">CH2OH</text>
+  </g>
+  <text x="750" y="586" text-anchor="middle" font-size="25" font-weight="600" fill="#3d5f76">D</text>
+  <text x="750" y="620" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#7a6a55">every sugar you eat — D-glucose</text>
+</svg>

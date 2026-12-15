@@ -131,4 +131,4 @@ Do you want to grow spiritually? Do you desire greater intimacy with God? Do you
 
 —-
 
-**Update:** we have now completed our fourth consecutive 21-day fast — [here’s what God did](/2026-fast).
+**Update:** we have now completed our fourth consecutive 21-day fast — [here’s what God did](/2026-fast). When the fast breaks, break it slowly and with thanks: the [bread on the table](/bread) is grace twice over.
