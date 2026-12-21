@@ -31,7 +31,7 @@ Every worldview answers two questions: what is the world’s greatest problem, a
 
 Left-wing ideology is a rival worldview — and a profoundly anti-biblical one. At its best, it speaks the language of compassion: nobody should be left behind, nobody should suffer more than another. But its diagnosis is different. It identifies **inequality** as the world’s greatest evil. Since it believes humanity is inherently good, all suffering must have an external cause: structural oppression, unjust power imbalances. The solution, therefore, is political revolution — to overturn those structures and build **a utopia free from inequality**.
 
-Follow this logic to its end and you reach a disturbing conclusion. To eliminate inequality, you must eliminate the things that *produce* inequality: ([family](/family) (parents inevitably favour their own children)), religion (the Creator-creature axis is the ultimate oppressor-oppressed power differential), and private property (it creates material distinction). Left-wing ideology is not merely a policy preference. It is a comprehensive worldview aimed at **dismantling creation itself**.
+Follow this logic to its end and you reach a disturbing conclusion. To eliminate inequality, you must eliminate the things that *produce* inequality: [family](/family) (parents inevitably favour their own children), religion (the Creator-creature axis is the ultimate oppressor-oppressed power differential), and private property (it creates material distinction). Left-wing ideology is not merely a policy preference. It is a comprehensive worldview aimed at **dismantling creation itself**.
 
 ### The distinctions God called good
 
@@ -63,7 +63,7 @@ The **Tenth Commandment** cuts even deeper:
 
 The entire left-wing project — its obsession with inequality, its demand for redistribution — is, at its root, covetousness systematised into a political programme. What leftists call “inequality” is **envy with an ideology**.
 
-God grants us **free will and personal responsibility**. “He who has a slack hand becomes poor, but the hand of the diligent makes rich” (Proverbs 10:4). The New Testament is blunt: “If anyone will not work, neither shall he eat” (2 Thessalonians 3:10). Human dignity includes the **dignity of consequences**.
+God grants us **free will and personal responsibility**. “He who has a slack hand becomes poor, but the hand of the diligent makes rich” (Proverbs 10:4). The New Testament is blunt: “If anyone will not work, [neither shall he eat](/starve)” (2 Thessalonians 3:10). Human dignity includes the **dignity of consequences**.
 
 Leviticus 19 commands impartial judgement — not even to the poor:
 
