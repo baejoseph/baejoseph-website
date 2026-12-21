@@ -93,7 +93,7 @@ For Jesus Christ is the Creator. He is the image of the invisible God, the first
 
 All things were made *by* Him — and made *for* Him. All things stand *in* Him. The distinctions leftism wants to erase were not accidents of history; they are the fingerprints of the Creator’s hand, and they hold together only because they hold in Him.
 
-To erase them is to deny the One who made them. That is why Satanism is honest about what it is, and leftism is not: Satanism remains a fringe movement that most people dismiss, while left-wing ideology has already captured our culture, media, politics, and education systems. And when you trace both to their roots, they come from the same place — as Part 3 of this series will show.
+To erase them is to deny the One who made them. That is why Satanism is honest about what it is, and leftism is not: Satanism remains a fringe movement that most people dismiss, while left-wing ideology has already captured our culture, media, politics, and education systems. And when you trace both to their roots, they come from [the same place](/roots).
 
 The Kingdom of God will not be built by any political party or social movement. It will come in the glorious appearing of our Lord, who alone will make all things new (Revelation 21:5).
 
