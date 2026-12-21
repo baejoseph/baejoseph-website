@@ -29,10 +29,10 @@ The thinkers of the Frankfurt School later migrated to Harvard and began what be
 The Italian Marxist **Antonio Gramsci** saw clearly what needed to happen to make this revolution succeed. The proletarian uprising was not coming. So instead, he proposed a “war of position”: slow, patient infiltration of every cultural institution — schools, universities, media, churches. The goal was not to seize the state directly but to reshape **what people believe**, until the revolutionary worldview felt like common sense. **Control the culture, and you control everything.**
 
 > All organisations that are not actually right-wing will over time become left-wing.
-
+>
 > O’Sullivan’s First Law
 
-This is why institutions do not need to be explicitly Marxist to drift leftward. The pressure is always in one direction — and it has been, for a hundred years. The modern state, and every institution it touches, is the prize of this long march.
+This is why institutions do not need to be explicitly Marxist to drift leftward. The pressure is always in one direction — and it has been, for a hundred years. The [modern state](/family), and every institution it touches, is the prize of this long march.
 
 ### The deeper root: Gnosticism
 
@@ -47,7 +47,7 @@ Gnosticism declared the creation of male and female to be itself evil — one of
 And then there is the serpent’s original lie:
 
 > “For God knows that in the day you eat of it your eyes will be opened, and you will be like God, knowing good and evil.”
-
+>
 > Genesis 3:5
 
 This is the precise promise of left-wing utopianism — that we can, through human effort and political will, create paradise on earth. The technical term is “immanentising the eschaton”: **dragging the Kingdom of Heaven into history by force, without God**. In this way, [everyone is obsessed with eschatology](/eschatology).
@@ -61,14 +61,14 @@ Tragically, there are [too many moderate and left-leaning theologians](/keller) 
 This is a gross misrepresentation. The angel said it plainly:
 
 > “And she will bring forth a Son, and you shall call His name JESUS, for He will save His people from their sins.”
-
+>
 > Matthew 1:21
 
 Not from poverty. Not from political oppression. From *sin*.
 
-Consider the evidence on their own terms. If Jesus came primarily for the political liberation of the oppressed, why — living under brutal Roman military occupation — did he never say a single word about the structural injustice of Roman rule? Instead, he said: “If a soldier compels you to go one mile, go with him two.” He said: “Give to Caesar what is Caesar’s.”
+Consider the evidence on their own terms. If Jesus came primarily for the political liberation of the oppressed, why — living under brutal Roman military occupation — did He never say a single word about the structural injustice of Roman rule? Instead, He said: “If a soldier compels you to go one mile, go with him two.” He said: “Give to Caesar what is Caesar’s.”
 
-One of his twelve disciples, Simon, was a Zealot — a member of a violent revolutionary movement dedicated to overthrowing Roman occupation by force. He came to Jesus as a political revolutionary looking for a political messiah. But after witnessing the crucifixion, the resurrection, and the outpouring of the Spirit at Pentecost, he abandoned his revolutionary agenda entirely and gave his life to preaching the Gospel — unto death.
+One of His twelve disciples, Simon, was a Zealot — a member of a violent revolutionary movement dedicated to overthrowing Roman occupation by force. He came to Jesus as a political revolutionary looking for a political messiah. But after witnessing the crucifixion, the resurrection, and the outpouring of the Spirit at Pentecost, he abandoned his revolutionary agenda entirely and gave his life to preaching the Gospel — unto death.
 
 Why, then, do some Christians today — living in a society incomparably freer and more prosperous than Roman-occupied Judea — fall into the same trap as Simon the Zealot *before his conversion*? Why do they turn Jesus into a means for their political programme?
 
