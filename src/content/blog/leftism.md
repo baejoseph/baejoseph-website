@@ -33,11 +33,21 @@ Left-wing ideology is a rival worldview — and a profoundly anti-biblical one. 
 
 Follow this logic to its end and you reach a disturbing conclusion. To eliminate inequality, you must eliminate the things that *produce* inequality: ([family](/family) (parents inevitably favour their own children)), religion (the Creator-creature axis is the ultimate oppressor-oppressed power differential), and private property (it creates material distinction). Left-wing ideology is not merely a policy preference. It is a comprehensive worldview aimed at **dismantling creation itself**.
 
-### Three things I am not saying
+### The distinctions God called good
 
-Before the verdict, the distinctions.
+Here is the heart of it. Leftism is not primarily about fairness. It is about **erasing distinctions** — and God put those distinctions there, and called them good.
 
-First, I am not saying that caring for the poor is wrong. Charity is biblical — “distributing to the needs of the saints” (Romans 12:13). Second, I am not saying that every policy disagreement with a left-wing voter makes them a heretic. Policy is a matter of prudence, and Christians can differ there. Third — and this is the one that matters — I am saying that left-wing ideology, taken as a *worldview*, is a **rival gospel**. It has its own diagnosis of evil, its own saviour (the state), and its own promised paradise. That is the thing to judge, not the kindness of individual people.
+“male and female He created them” (Genesis 1:27). “Then God saw everything that He had made, and indeed *it* *was* very good” (Genesis 1:31). Male and female are not a problem to be solved; they are a distinction to be honoured. “For Adam was formed first, then Eve” (1 Timothy 2:13) — even the order is fixed, and fixed by God.
+
+Parent and child are a distinction too: “Honor your father and your mother” (Exodus 20:12). The family is not a failed experiment in equality; it is the first school of authority, and God commanded honour for it.
+
+Owner and rest are a distinction as well: “have dominion over the fish of the sea, over the birds of the air, and over every living thing that moves on the earth” (Genesis 1:28). God gave Adam and Eve a world to rule — not a world to level. And the Parable of the Talents shows what happens to distinctions in the Kingdom of Heaven: they are not erased but *magnified* — “to everyone who has, more will be given, and he will have abundance” (Matthew 25:29). The only place in all of Scripture where all distinction vanishes is hell and the lake of fire. The left-wing utopia looks more like **hell** than heaven.
+
+### Why it deceives
+
+And yet people — including Christians — fall for it. Because it does not arrive in the language of rebellion. It arrives in the language of love.
+
+“Social justice.” “Equality.” “Compassion.” Who could be against those words? The deception is the point. Leftism borrows the vocabulary of the Gospel and spends it on a different gospel: a worldview with its own diagnosis of evil, its own saviour (the state), and its own promised paradise. Genuine charity is biblical — “distributing to the needs of the saints” (Romans 12:13). Policy disagreement is legitimate. What is not legitimate is mistaking the worldview for the virtue. A person can feed the hungry and still be serving a false father — and the more compassionate the language, the harder it is to see.
 
 ### What the Bible actually says
 
@@ -52,8 +62,6 @@ The **Tenth Commandment** cuts even deeper:
 > Exodus 20:17
 
 The entire left-wing project — its obsession with inequality, its demand for redistribution — is, at its root, covetousness systematised into a political programme. What leftists call “inequality” is **envy with an ideology**.
-
-Is material inequality really evil? Every human being bears the image of God (Genesis 1:27) and has equal dignity before Him — that is non-negotiable. But the Bible also teaches that wealth, honour, and authority will differ between people, and that this is right and proper. The Parable of the Talents makes this stark: in the Kingdom of Heaven, distinctions are not erased but *magnified* — “to everyone who has, more will be given, and he will have abundance” (Matthew 25:29). Fascinatingly, the only place in all of Scripture where all distinction vanishes is hell and the lake of fire. The left-wing utopia looks more like **hell** than heaven.
 
 God grants us **free will and personal responsibility**. “He who has a slack hand becomes poor, but the hand of the diligent makes rich” (Proverbs 10:4). The New Testament is blunt: “If anyone will not work, neither shall he eat” (2 Thessalonians 3:10). Human dignity includes the **dignity of consequences**.
 
@@ -71,11 +79,21 @@ Two thousand years of history tell a clear story: **lasting social progress does
 
 The one revolution in modern history that actually worked — producing durable institutions of justice, liberty, and human dignity — was the American Revolution of 1776. And it succeeded *because* it was not utopian. The Founding Fathers (mostly Protestant Christians from England) built the Constitution on unchanging biblical foundations: the **dignity and freedom** of every human being made in God’s image. They were not trying to create paradise. They were trying to create conditions in which sinful humans could live together in ordered liberty.
 
-### The verdict
+### Rebellion against the Creator
 
 So, back to my opening question. Is leftism evil in the same way Satanism is?
 
-By now you can see why I say yes. **Satanism is honest about what it is; leftism is not.** Satanism remains a fringe movement that most people dismiss, while left-wing ideology has already captured our culture, media, politics, and education systems. And when you trace both to their roots, they come from the same place — as Part 3 of this series will show.
+Yes — and now you can see why. Leftism seeks to erase the very distinctions God put in creation and called good: male and female, parent and child, owner and rest. It does it in the language of compassion, so that decent people — even Christians — fall for it, thinking they are doing the kind thing. But at its root it is not compassion at all. It is **rebellion against the Creator**.
+
+For Jesus Christ is the Creator. He is the image of the invisible God, the firstborn over all creation (Colossians 1:15). And hear what the Apostle Paul says about Him:
+
+> “For by Him all things were created that are in heaven and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers. All things were created through Him and for Him. And He is before all things, and in Him all things consist.”
+>
+> Colossians 1:16–17
+
+All things were made *by* Him — and made *for* Him. All things stand *in* Him. The distinctions leftism wants to erase were not accidents of history; they are the fingerprints of the Creator’s hand, and they hold together only because they hold in Him.
+
+To erase them is to deny the One who made them. That is why Satanism is honest about what it is, and leftism is not: Satanism remains a fringe movement that most people dismiss, while left-wing ideology has already captured our culture, media, politics, and education systems. And when you trace both to their roots, they come from the same place — as Part 3 of this series will show.
 
 The Kingdom of God will not be built by any political party or social movement. It will come in the glorious appearing of our Lord, who alone will make all things new (Revelation 21:5).
 
