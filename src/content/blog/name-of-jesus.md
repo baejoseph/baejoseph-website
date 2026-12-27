@@ -22,7 +22,7 @@ I didn’t have to finish the sentence. He understood exactly what I was saying,
 >
 > Matthew 10:32 (NKJV)
 
-Here is one of the few instances when Christians can acknowledge their [allegiance](/allegiance) to their Lord and Saviour Jesus Christ in today’s [politically correct](/leftism), [hr](/hr)-ruled western workplace. We don’t have to be loud or aggressive about it. We just have to be willing to get up from our seat.
+Here is one of the few instances when Christians can acknowledge their [allegiance](/allegiance) to their Lord and Saviour Jesus Christ in today’s [politically correct](/leftism), [hr-ruled](/hr) western workplace. We don’t have to be loud or aggressive about it. We just have to be [willing](/courage) to get up from our seat.
 
 ## Update
 
