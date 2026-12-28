@@ -44,23 +44,19 @@ Last year’s P60 — the annual statement of what I was paid and what was taken
 
 For one of me, there are **ten thousand Rashids, Abdullas, and Mohammeds** whose whole families — multiple wives, many of them first-cousin marriages, and many children, some born with medical needs and complications arising from consanguineous marriage — sit on benefits. Billions of pounds of taxpayer money, spent to keep these foreign families on welfare. But that is not the insult. The insult is that these men and women have never felt a flicker of gratitude for the country that houses them, and many are biding their time until their Dawah is fulfilled. **That is the demographic jihad, and it does not require a single bomb.**
 
-And in the meantime, they commit the greatest atrocities Islam has seen in its 1,400-year history: the systematic grooming and gang-rape of hundreds of thousands of white British girls — “infidel meat”, to be consumed and trashed like war spoils, in obedience to their paedophile warlord prophet, curse be upon his name.
+And in the meantime, they commit the [greatest atrocities](/reckoning) these British Isles have seen in their 2,000-year history: the systematic grooming and gang-rape of [hundreds of thousands of white British girls](/inquiry) — “infidel meat”, to be consumed and trashed like war spoils, in obedience to their paedophile warlord prophet, curse be upon his name.
 
-So when I say that the United Kingdom should stop immigration from some nations altogether and cut it to a trickle from the rest, and — with [Rupert Lowe](/restore) — that remigration means **millions must go**, I am not exempting myself. I know exactly what the difference is between my case and the ten thousand. **It is not the colour of my skin. It is that we came to contribute and integrate, while they came to take and conquer.**
+So when I say that the United Kingdom should stop immigration from some nations altogether and cut it to a trickle from the rest, and — with [Rupert Lowe](/restore) — that remigration means **millions must go**, I am not exempting myself. I know exactly what the difference is between my case and the ten thousand. **It is not the colour of my skin. It is that I came to contribute and integrate, while they came to take and conquer.**
 
 ## Not Racist
 
 Not long ago a woman I know — extremely liberal — came back from two weeks in Japan. She could not stop marvelling at it. Everyone was Japanese. The culture was intact, strong, and unmistakable. I nearly said the obvious thing: *now do the same for the English*.
 
-Say it out loud, and you are called a racist. So understand what I am defending and what I am not. **I am not English.** I was not born here. My blood is Korean, my ancestors are from the peninsula, and I do not pretend otherwise. But I have taken the oath, I pay the tax, and I have adopted this country as mine — and **I want the English to be allowed to keep England**. The white English, to put it plainly. If that makes me a white supremacist, the word has lost all meaning. I am not defending a race because it is a race. I am defending a people, a language, a history, and a way of life that took **a thousand years to build and has been dismantled in fifty**.
+Say it out loud, and you are called a [racist](/racist). So understand what I am defending and what I am not. **I am not English.** I was not born here. My blood is Korean, my ancestors are from the peninsula, and I do not pretend otherwise. But I have taken the oath, I pay the tax, and I have adopted this country as mine — and **I want the English to be allowed to keep England**. The white English, to put it plainly. If that makes me a white supremacist, the word has lost all meaning. I am not defending a race because it is a race. I am defending a people, a language, a history, and a way of life that took **a thousand years to build and has been largely dismantled in fifty**.
 
-## Isnats
+## I will gladly go
 
-So what is the alternative? Between the ethnats (**ethno-nationalists**), who would make blood and ancestry the whole of the test, and the civnats (**civic nationalists**), who would hand a passport to anyone who fills in the form and recites the words, there is a middle way. I call it **Isnats**: Islam-free nationalism.
-
-**Isnats is a loyalty test, not a blood test.** And it is not aimed only at Islam. Any element that refuses to integrate and contribute — to our culture, our economy, our society — while hating the West that feeds it, is biting the hand that feeds it. That is not an ethnicity. It is a behaviour. **Behaviour can be judged.**
-
-That test is not a thought experiment. In October I went to a black-tie dinner on AI and national sovereignty — the perfect Venn diagram of my two interests. I was the only East Asian in a room of white English people, and I was too excited to mind: Rupert Lowe and **Charlie Downes** were both there. Before the speeches I went over to Charlie to tell him to keep going — and to please hire the best 24/7 security money can buy, knowing how deranged the leftists and the moslems of the Red-Green alliance are.
+In October I went to a black-tie dinner on AI and national sovereignty — the perfect Venn diagram of my two interests. I was the only East Asian in a room of white English people, and I was too excited to mind: Rupert Lowe and **Charlie Downes** were both there. Before the speeches I went over to Charlie to tell him to keep going — and to please hire the best 24/7 security money can buy, knowing how deranged the leftists and the moslems of the Red-Green alliance are.
 
 The excellent Hunter Ash spoke on Sovereign AI for the UK, and made the case that **AI is increasingly essential for meaningful national sovereignty**. AI and nationalism are aligned in ways most people have not realised: automation eliminates the economic driver of mass migration, and the boom from a large AI infrastructure buildout could cover the temporary disruption that large-scale remigration would inflict on the economy.
 
@@ -72,9 +68,17 @@ After the talk, as we mingled and introduced ourselves in small groups, many of 
 
 ![A black-tie selfie at the dinner: Joseph Bae beside Charlie Downes, who is giving a thumbs-up](/assets/immigration-selfie.jpg)
 
-They laughed, and called me their *based* Korean bro — like Ryan Williams, the Scottish Korean: a brave legend who took a metaphorical bullet for all of us.
+They laughed, and called me their *based* Korean bro — like **Ryan Williams**, the Scottish Korean: a brave legend who took a metaphorical bullet for all of us.
 
-Think about what happened in that room. The man with the most to lose from an English England was the one begging for it — and the men who are called racists for wanting their own country took him as one of their own. **They did not ask for my bloodline. They asked for my loyalty, and they have it.**
+Think about what happened in that room. The man with the most to lose from a Restore Britain England was the one begging for it — and the men who are called racists for wanting their own country took him as one of their own. **They did not ask for my bloodline. They asked for my loyalty, and they have it.**
+
+## Isnats
+
+Between the **ethnats** (**ethno-nationalists**), who would make blood and ancestry the whole of the test, and the **civnats** (**civic nationalists**), who would hand a passport to anyone who fills in the form and recites the words, there is a middle way. I call it **Isnats**: **Islam-free nationalism**.
+
+**Isnats is a loyalty test, not a blood test.** And it is not aimed only at Islam. Any element that refuses to integrate and contribute — to our culture, our economy, our society — while hating the West that feeds it, is biting the hand that feeds it. And they must go by the millions. The mass migration of these invaders happened without the consent of the native British population; their own forced remigration must happen without their own consent.
+
+## Five million times more
 
 Consider what the courts have just done with **Kiran Kaur**, the mother of the man who killed [Henry Nowak](/nowak). She argued that deportation to India would breach her human rights. On 23 December 2026 the **Upper Tribunal** refused her: **Judge Helen Rimington** dismissed all seven grounds and set out why.
 
