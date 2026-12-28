@@ -11,6 +11,8 @@ tags: ["eschatology"]
 
 This article is based on the [teaching](https://youtu.be/3DMhMl3Kabc) of [Arnold Fruchtenbaum](https://www.ariel.org).
 
+*Update (December 2026): I now read the “fullness of the Gentiles” (Romans 11:25) not as the close of the church age but as the Tribulation harvest gathered by the 144,000 — see [The Fullness of the Gentiles](/gentiles).*
+
 -   God’s plan for Israel involves Jesus’ second coming at the end of the 7-year Tribulation period.
 -   God’s plan for the Church involves the rapture of believers (Jesus’ return in the air) before the outpouring of God’s wrath.
 

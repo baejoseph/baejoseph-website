@@ -11,6 +11,8 @@ tags: ["eschatology", "theology"]
 
 The following is my current (as of May 2024) eschatology: what I think happens when I die (or when Jesus returns, whichever comes first), according the Bible.
 
+*Update (December 2026): on “the fullness of the Gentiles” (Romans 11:25) — long read as the end of the church age — I now hold that it is the harvest of the Tribulation, gathered by the 144,000; see [The Fullness of the Gentiles](/gentiles).*
+
 1\. Immediate Presence with the Lord: At death (if I die before the rapture that is), I believe my spirit will immediately be ushered into God’s presence, entering a state of peace and rest away from the physical body. This “temporary” heaven or paradise serves as an intermediate state where believers dwell with God until Jesus’ Second Coming (see below). Paul expresses this hope in 2 Corinthians 5:8: “To be absent from the body \[is\] to be present with the Lord.” This concept finds further support in Jesus’ assurance to the thief on the cross in Luke 23:43: “Amen Amen, today you will be with Me in paradise.”
 
 2\. The Body Awaits Resurrection: Meanwhile, my physical body on Earth undergoes natural decay. However, this state is temporary, as the body “sleeps” in anticipation of the First Resurrection (see below), when God will miraculously transform the body and reunite it with the spirit, entering into a glorified resurrection body state to partake in the rapture.
