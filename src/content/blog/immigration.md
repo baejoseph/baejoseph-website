@@ -66,6 +66,20 @@ Between the **ethno-nationalists**, who would make blood and ancestry the whole 
 
 **Isnats is a loyalty test, not a blood test.** And it is not aimed only at Islam. Any element that refuses to integrate and contribute — to our culture, our economy, our society — while hating the West that feeds it, is biting the hand that feeds it. That is not an ethnicity. It is a behaviour. **Behaviour can be judged.**
 
+In October I went to a black-tie dinner on AI and national sovereignty — the perfect Venn diagram of my two interests. I was the only Asian in a room of white English people. I was too excited to mind: Rupert Lowe and **Charlie Downes** were both there, and I went over to Charlie to tell him to keep going — and to hire the best 24/7 security money can buy, knowing how deranged the leftists and the moslems of the Red-Green alliance are.
+
+![The slide on the screen at the dinner: “AI and Nationalism are Aligned”](/assets/immigration-slide.jpg)
+
+The slide said it better than I can. **AI is increasingly essential for meaningful national sovereignty.** Automation eliminates the economic driver of mass migration. And the economic boom of a large AI infrastructure buildout could cover the temporary disruption of remigration. Where the engineer and the patriot are the same man — that is my corner of the argument.
+
+Somewhere in the evening I caught the room looking at me. A non-white British native at a black-tie dinner full of white English patriots is, put gently, a *non-sequitur* — the puzzle in the corner of their evening. So I told Charlie what I actually think. I love Britain too much for this. I would rather Restore Britain took full control of the country even if the price were my own deportation — me, my wife, my children, back to South Korea. **That is an option I would take tomorrow, and gladly, over the status quo.** Not a flourish. A preference.
+
+![A black-tie selfie at the dinner: Joseph Bae beside Charlie Downes, who is giving a thumbs-up](/assets/immigration-selfie.jpg)
+
+They laughed, and called me their *based* Korean bro — like Ryan Williams, the Scottish Korean: a legend, and all the more power to him.
+
+Think about what happened in that room. The man with the most to lose from an English England was the one begging for it — and the men who are called racists for wanting their own country took him as one of their own. **They did not ask for my bloodline. They asked for my loyalty, and they have it.**
+
 Consider what the courts have just done with **Kiran Kaur**, the mother of the man who killed [Henry Nowak](/nowak). She argued that deportation to India would breach her human rights. On 23 December the **Upper Tribunal** refused her: **Judge Helen Rimington** dismissed all seven grounds and set out why.
 
 > “The applicant speaks little English, she consciously retained her Indian citizenship, never applying for British citizenship, has not paid tax, and has engaged in criminal activity.
