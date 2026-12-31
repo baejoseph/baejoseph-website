@@ -13,20 +13,19 @@ pairedSlug: "2026회고"
 >
 > Psalm 103:2 (NKJV)
 
-Sixty-five essays this year. I did not set out to write that many; the year handed them over one at a time. But David does not say “forget not some of His benefits.” He says **all** of them, and he says it to his own soul, because the soul is the one that forgets. So here is the ledger, written down while I can still remember.
+They are saying 2026 was the last normal year, and I think they are right. The people building the models say it openly now: superintelligence within a year or two, and nothing after 2026 looking the way it did before. I do not know what 2027 holds. Nobody does. What I know is that this year, while the world was being reshaped, God was not surprised by any of it.
 
-They are saying 2026 was the last normal year, and I think they are right. The people building the models say it openly now: superintelligence within a year or two, and nothing after 2026 looking the way it did before. I do not know what 2027 holds. Nobody does. What I know is that this year, while the world was being reshaped, God was not surprised by any of it, and **not one of His benefits went missing**.
-
-Here is the whole year, in the clusters it belongs to.
+I grouped my 60+ posts this year into clusters below:
 
 ## The slow trainwreck: Britain
 
-Britain is not collapsing. It is declining at a civilised pace, in committee, which is exactly what makes it a slow trainwreck and not a crash.
+Britain is collapsing. This was a primary concern for me in 2026.
 
 - 🔫 [Disarm and Starve](/control) — the tyrant’s oldest play: control the food, then take the weapons
-- 🐑 [The Shepherd’s Betrayal](/halal) — the animal welfare movement that will not look at **halal slaughter**
-- 🇬🇧 [I Joined Restore Britain](/restore) — **seventy thousand in a week**, and the whole machine screamed *nazi*
-- ⚖️ [England’s Reckoning](/reckoning) — **Psalm 101** read over the inquiry’s findings
+- 🐑 [The Shepherd’s Betrayal](/halal) — animal-obsessed Britain will not look at **halal slaughter** because [racism](/racist)
+- 🇬🇧 [I Joined Restore Britain](/restore) — Rupert Lowe is going to be a household name in the UK soon.
+- ⚖️ [England’s Reckoning](/reckoning) — the horrors of Islam unleashed on the Brits, enabled by the two-tier elites.
+- 🩸 [The Rape Gang Inquiry](/inquiry) — **250,000 girls**, 149 districts, and the institutions that looked away
 - 🦁 [Operation Epic Fury](/epic-fury) — Iran’s theocracy **decapitated in one night**
 - 🚢 [Lloyd’s of London vs. America](/lloyd) — Britain’s foreign policy is **no longer its own**
 - 👶🏻 [Sad Night in the UK](/abortion) — the Lords vote for abortion to the point of birth, **185 to 148**
@@ -35,7 +34,6 @@ Britain is not collapsing. It is declining at a civilised pace, in committee, wh
 - 🪓 [We Got Rid of Our HR Team](/hr) — a whole department that existed to **create the problems it solved**
 - 🔪 [Nowak](/nowak) — eighteen years old, walking home, five stab wounds and nothing to justify them
 - 🏴‍☠️ [Diversity Is Not Our Strength](/diversity) — the greatest lie of our society, when the word it was reaching for is **unity**
-- 🩸 [The Rape Gang Inquiry](/inquiry) — **250,000 girls**, 149 districts, and the institutions that looked away
 - 🎓 [The Arday Fiasco](/arday) — the professor Cambridge appointed, celebrated, and lost
 - ⚖️ [Upside Down](/public) — the Fort Hood execution, and the people **horrified by justice**
 - 🛂 [My Immigration Story](/immigration) — **the elephant in the room**, with the paperwork attached
@@ -132,9 +130,9 @@ Five posts were not about the world at all. They were about us.
 
 ## Forget not all His benefits
 
-Sixty-five essays in English and sixty-five in Korean, two apps, three games, seven books, one 21-day fast, five days at OCCA, eighty-seven souls on a Tuesday morning in Luton. I list them because Israel was told to remember, and because the next year will test whether I meant it.
+Sixty-five essays in English and sixty-five in Korean, two apps, three games, seven books, one 21-day fast, five days at OCCA, eighty-seven souls on a Tuesday morning in Luton.
 
-What I see in the list is not my year. It is His patience. A country that has forgotten God, a world training its machines to lie, a church that has settled for less than both — and in the middle of it, a man who was given a milk jug, a night’s sleep, a broken loaf, a wife to fast with, sons to recite Psalms with, and a Tuesday in a shopping square. **Not one of these benefits was earned, and not one of them was forgotten.**
+Living in a country that has forgotten God, a world training its machines to lie, a church that has settled for less than both — and yet in the middle of it all, God has been faithful to me. **Not one of these benefits was earned, and not one of them was forgotten.**
 
 Bless the Lᴏʀᴅ, O my soul,
 And all that is within me, bless His holy name!
